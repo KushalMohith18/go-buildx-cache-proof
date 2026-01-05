@@ -1,4 +1,4 @@
-module go-buildx-cache-proof
+module github.com/KushalMohith18/go-buildx-cache-proof
 
 go 1.21
 
