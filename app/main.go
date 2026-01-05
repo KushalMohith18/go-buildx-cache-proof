@@ -11,7 +11,7 @@ func heavy() string {
     var b strings.Builder
     for i := 0; i < 300000; i++ {
         r := rune(i % unicode.MaxRune)
-        b.WriteRune(norm.NFC.String(string(r))[0])
+        b.WriteString(norm.NFC.String(string(r)))
     }
     return b.String()
 }
